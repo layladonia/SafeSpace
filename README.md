@@ -7,8 +7,6 @@ Texas A&M University, CSCE 482 Senior Capstone, Fall 2026 (Hammond section).
 **Team:** Layla Donia · Kloie Kim · Bhavana Venkatesh · Caiti McInerny
 **Instructor:** Dr. Tracy Hammond · **TA:** Fatemeh Mirhoasseini · **Sponsor:** Dr. Nadim Adi
 
-**Final release:** `capstone-final` (see [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md))
-
 > **Independent project.** SafeSpace contains only student-written code, public and open-source tools, and Apple's public developer frameworks. It uses no proprietary code, models, datasets, thresholds or credentials from any outside organization.
 >
 > **Not a safety rating.** SafeSpace measures and describes colors in a photo. It does not certify that a room is safe, accessible or suitable for any person or condition.
@@ -119,7 +117,6 @@ docs/
   Privacy/                    Face/person anonymization design and JSON schema fragment
   SwiftUiShell/               App shell setup, signing and device-run guide
   Usability/                  Usability moderator guide, SUS form and SUS scoring sheet
-  RELEASE_NOTES.md            Final release notes and contribution snapshot
   SafeSpace-Final-Report.pdf  Final capstone project report (design, user study, project management)
 ```
 
@@ -303,7 +300,7 @@ Main contributions visible in the commit history:
 | **Kloie Kim** | `KloieK`, `Kloie Kim` | Core package structure; CIEDE2000 with Sharma tests and Python reference; data/API contract; palette tests and loader fixes; findings wording templates; `safespace-cli analyze` and S1 baseline script; on-disk assessment storage (save, reopen, delete); photo quality metrics; anonymization review fixes; storage statement and delete confirmations; accessibility and legacy-assessment fixes. |
 | **Layla Donia** | `layladonia`, `layladonia1` | README and project setup; `assessment.json` v0 and step states; first 20 licensed test images; palette analysis in the app; median-cut baseline and method comparison; face/person anonymization with Apple Vision; usability study materials; final UI design, app icon, launch screen, color names and limitation cleanup; repository releases. |
 
-One member developed on a Windows laptop without Xcode, so the color math, wording, storage models and command-line tool were kept free of Apple-only imports, and work that needed Xcode or an iPhone was paired with a Mac-based teammate (final report, Appendix A.2). Commit counts per person are in [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md#contribution-snapshot). Full history: [GitHub Insights → Contributors](https://github.com/layladonia/SafeSpace/graphs/contributors).
+One member developed on a Windows laptop without Xcode, so the color math, wording, storage models and command-line tool were kept free of Apple-only imports, and work that needed Xcode or an iPhone was paired with a Mac-based teammate (final report, Appendix A.2).
 
 ## 15. Release history
 
@@ -312,8 +309,6 @@ One member developed on a Windows laptop without Xcode, so the color math, wordi
 | `v0` | 2026-10-05 | Initial repository and README |
 | `v0.1` | 2026-10-20 | SwiftUI shell, color conversions, CIEDE2000, first test images |
 | `v1.0` | 2026-11-11 (release published) | Palette engine, storage, CLI, photo quality metrics |
-| `capstone-final` | 2026-11-30 | Final archival release: privacy masking, two-area comparison, final UI ([release notes](docs/RELEASE_NOTES.md)) |
-
 ## 16. Licenses and attribution
 
 - Room photos in `Datasets/room-photos/` come from Wikimedia Commons and other openly licensed sources. Each image's creator, license and source page are listed in [`manifest.csv`](Datasets/room-photos/manifest.csv); follow each image's license, including attribution and share-alike terms.
